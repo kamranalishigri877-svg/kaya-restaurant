@@ -72,24 +72,49 @@
         }
         
         .menu-item {
+            display: flex;
+            align-items: center;
             padding: 15px;
-            margin: 10px 0;
+            margin: 15px 0;
             background-color: white;
             border-left: 4px solid #e74c3c;
             border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .menu-item-image {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-right: 20px;
+            flex-shrink: 0;
+        }
+        
+        .menu-item-details {
+            flex-grow: 1;
         }
         
         .item-name {
             font-weight: bold;
             color: #2c3e50;
             font-size: 18px;
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        .item-description {
+            color: #7f8c8d;
+            font-size: 14px;
+            margin: 5px 0;
         }
         
         .item-price {
-            float: right;
             color: #27ae60;
             font-weight: bold;
-            font-size: 18px;
+            font-size: 20px;
+            margin-top: 8px;
+            display: block;
         }
     </style>
 </head>
@@ -112,82 +137,124 @@
         <div class="menu-section">
             <h2>🥗 Starters</h2>
             <div class="menu-item">
-                <span class="item-name">Spring Rolls</span>
-                <span class="item-price">$5.99</span>
-                <br><small>Crispy vegetables wrapped in golden pastry</small>
+                <img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=400&h=400&fit=crop" alt="Spring Rolls" class="menu-item-image">
+                <div class="menu-item-details">
+                    <span class="item-name">Spring Rolls</span>
+                    <p class="item-description">Crispy vegetables wrapped in golden pastry</p>
+                    <span class="item-price">$5.99</span>
+                </div>
             </div>
             <div class="menu-item">
-                <span class="item-name">Garlic Bread</span>
-                <span class="item-price">$4.99</span>
-                <br><small>Toasted bread with butter and fresh garlic</small>
+                <img src="https://images.unsplash.com/photo-1619096252214-ef06c45683e3?w=400&h=400&fit=crop" alt="Garlic Bread" class="menu-item-image">
+                <div class="menu-item-details">
+                    <span class="item-name">Garlic Bread</span>
+                    <p class="item-description">Toasted bread with butter and fresh garlic</p>
+                    <span class="item-price">$4.99</span>
+                </div>
             </div>
             <div class="menu-item">
-                <span class="item-name">Soup of the Day</span>
-                <span class="item-price">$6.99</span>
-                <br><small>Ask your server for today's special</small>
+                <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400&h=400&fit=crop" alt="Soup" class="menu-item-image">
+                <div class="menu-item-details">
+                    <span class="item-name">Soup of the Day</span>
+                    <p class="item-description">Ask your server for today's special</p>
+                    <span class="item-price">$6.99</span>
+                </div>
             </div>
         </div>
         
         <div class="menu-section">
             <h2>🍖 Main Course</h2>
             <div class="menu-item">
-                <span class="item-name">Grilled Chicken</span>
-                <span class="item-price">$12.99</span>
-                <br><small>Tender chicken breast with herbs and spices</small>
+                <img src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=400&h=400&fit=crop" alt="Grilled Chicken" class="menu-item-image">
+                <div class="menu-item-details">
+                    <span class="item-name">Grilled Chicken</span>
+                    <p class="item-description">Tender chicken breast with herbs and spices</p>
+                    <span class="item-price">$12.99</span>
+                </div>
             </div>
             <div class="menu-item">
-                <span class="item-name">Beef Steak</span>
-                <span class="item-price">$15.99</span>
-                <br><small>Premium cut cooked to perfection</small>
+                <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=400&h=400&fit=crop" alt="Beef Steak" class="menu-item-image">
+                <div class="menu-item-details">
+                    <span class="item-name">Beef Steak</span>
+                    <p class="item-description">Premium cut cooked to perfection</p>
+                    <span class="item-price">$15.99</span>
+                </div>
             </div>
             <div class="menu-item">
-                <span class="item-name">Vegetable Pasta</span>
-                <span class="item-price">$10.99</span>
-                <br><small>Fresh pasta with seasonal vegetables</small>
+                <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400&h=400&fit=crop" alt="Vegetable Pasta" class="menu-item-image">
+                <div class="menu-item-details">
+                    <span class="item-name">Vegetable Pasta</span>
+                    <p class="item-description">Fresh pasta with seasonal vegetables</p>
+                    <span class="item-price">$10.99</span>
+                </div>
             </div>
             <div class="menu-item">
-                <span class="item-name">Fish and Chips</span>
-                <span class="item-price">$13.99</span>
-                <br><small>Crispy battered fish with golden fries</small>
+                <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=400&h=400&fit=crop" alt="Fish and Chips" class="menu-item-image">
+                <div class="menu-item-details">
+                    <span class="item-name">Fish and Chips</span>
+                    <p class="item-description">Crispy battered fish with golden fries</p>
+                    <span class="item-price">$13.99</span>
+                </div>
             </div>
         </div>
         
         <div class="menu-section">
             <h2>🍰 Desserts</h2>
             <div class="menu-item">
-                <span class="item-name">Chocolate Cake</span>
-                <span class="item-price">$5.99</span>
-                <br><small>Rich chocolate layers with frosting</small>
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=400&fit=crop" alt="Chocolate Cake" class="menu-item-image">
+                <div class="menu-item-details">
+                    <span class="item-name">Chocolate Cake</span>
+                    <p class="item-description">Rich chocolate layers with frosting</p>
+                    <span class="item-price">$5.99</span>
+                </div>
             </div>
             <div class="menu-item">
-                <span class="item-name">Ice Cream</span>
-                <span class="item-price">$4.99</span>
-                <br><small>Choice of vanilla, chocolate, or strawberry</small>
+                <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400&h=400&fit=crop" alt="Ice Cream" class="menu-item-image">
+                <div class="menu-item-details">
+                    <span class="item-name">Ice Cream</span>
+                    <p class="item-description">Choice of vanilla, chocolate, or strawberry</p>
+                    <span class="item-price">$4.99</span>
+                </div>
             </div>
             <div class="menu-item">
-                <span class="item-name">Apple Pie</span>
-                <span class="item-price">$6.99</span>
-                <br><small>Homemade with cinnamon and love</small>
+                <img src="https://images.unsplash.com/photo-1535920527002-b35e96722eb9?w=400&h=400&fit=crop" alt="Apple Pie" class="menu-item-image">
+                <div class="menu-item-details">
+                    <span class="item-name">Apple Pie</span>
+                    <p class="item-description">Homemade with cinnamon and love</p>
+                    <span class="item-price">$6.99</span>
+                </div>
             </div>
         </div>
         
         <div class="menu-section">
             <h2>☕ Beverages</h2>
             <div class="menu-item">
-                <span class="item-name">Coffee</span>
-                <span class="item-price">$2.99</span>
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&h=400&fit=crop" alt="Coffee" class="menu-item-image">
+                <div class="menu-item-details">
+                    <span class="item-name">Coffee</span>
+                    <span class="item-price">$2.99</span>
+                </div>
             </div>
             <div class="menu-item">
-                <span class="item-name">Tea</span>
-                <span class="item-price">$2.99</span>
+                <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&h=400&fit=crop" alt="Tea" class="menu-item-image">
+                <div class="menu-item-details">
+                    <span class="item-name">Tea</span>
+                    <span class="item-price">$2.99</span>
+                </div>
             </div>
             <div class="menu-item">
-                <span class="item-name">Soft Drinks</span>
-                <span class="item-price">$1.99</span>
+                <img src="https://images.unsplash.com/photo-1581636625402-29b2a704ef13?w=400&h=400&fit=crop" alt="Soft Drinks" class="menu-item-image">
+                <div class="menu-item-details">
+                    <span class="item-name">Soft Drinks</span>
+                    <span class="item-price">$1.99</span>
+                </div>
             </div>
             <div class="menu-item">
-                <span class="item-name">Fresh Juice</span>
-                <span class="item-price">$3.99</span>
+                <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=400&h=400&fit=crop" alt="Fresh Juice" class="menu-item-image">
+                <div class="menu-item-details">
+                    <span class="item-name">Fresh Juice</span>
+                    <span class="item-price">$3.99</span>
+                </div>
             </div>
         </div>
     </div>
